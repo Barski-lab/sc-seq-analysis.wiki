@@ -43,7 +43,7 @@ To reproduce the analysis of single-cell RNA sequencing data described in the
 
 QC metrics and results of the low-quality cells removal.
 
- Raw                                              | Filtered
+ Before low-quality cells removal                 | Before low-quality cells removal
 :------------------------------------------------:|:------------------------------------------------:
 ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_raw_cells_count.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_fltr_cells_count.png)
 ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_raw_umi_dnst.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_fltr_umi_dnst.png)

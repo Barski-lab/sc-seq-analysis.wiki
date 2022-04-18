@@ -81,13 +81,13 @@ Example of UCSC Cell Browser window.
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_2_umap_spl_umi.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_2_umap_spl_gene.png) |
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_2_umap_spl_mito.png) ||
 
-**Step 2.** Dimensionality reduction and evaluating confounding sources of variation for ATAC assay.
+**Step 3.** Dimensionality reduction and evaluating confounding sources of variation for ATAC assay.
 
 |                                |                                |                                |
 |:------------------------------:|:------------------------------:|:------------------------------:|
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_3_umap.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_3_umap_qc_mtrcs.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_3_qc_dim_corr.png)
 
-**Step 3.** Cluster analysis of multimodal data, gene markers and differentially accessible peaks identification.
+**Step 4.** Cluster analysis of multimodal data, gene markers and differentially accessible peaks identification.
 |                                |                                |
 |:------------------------------:|:------------------------------:|
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_umap_res_0.5.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_avg_res_0.5.png) |

@@ -4,4 +4,44 @@ The main functional blocks of [sc-multiome-analyze-wf.cwl](https://github.com/Ba
 For detailed workflow structure refer to [CWL Viewer](https://w3id.org/cwl/view/git/e70b7fab45e4bd2abfb7dab2b8b1f79ce904ac69/workflows/sc-multiome-analyze-wf.cwl).
 
 ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/readme/sc-multiome-analyze-wf-scheme.png)
+
 --------
+
+To reproduce the analysis of Multiome ATAC and RNA sequencing data described in the 
+[WNN analysis of 10x Multiome, RNA + ATAC](https://satijalab.org/seurat/articles/weighted_nearest_neighbor_analysis.html#wnn-analysis-of-10x-multiome-rna-atac-1) vignette make sure you have [cwltool](https://github.com/common-workflow-language/cwltool), [Docker](https://www.docker.com/), `git` and `wget` tools installed. Then proceed to the following steps.
+
+:heavy_exclamation_mark: _With the minimum required Docker configuration (4 CPU and 32GB of RAM) the approximate running time is up to 3.5 h._
+
+1. Create a temporary folder and clone the current repository.
+   ```bash
+   mkdir sc_multiome
+   cd sc_multiome
+   git clone https://github.com/Barski-lab/sc-seq-analysis.git
+   ```
+2. Create a folder for input data. Download required input files using commands below.
+   ```bash
+   mkdir inputs
+   cd inputs
+   wget -O pbmc_granulocyte_sorted_10k_filtered_feature_bc_matrix.tar.gz https://cf.10xgenomics.com/samples/cell-arc/1.0.0/pbmc_granulocyte_sorted_10k/pbmc_granulocyte_sorted_10k_filtered_feature_bc_matrix.tar.gz
+   wget -O pbmc_granulocyte_sorted_10k_atac_fragments.tsv.gz https://cf.10xgenomics.com/samples/cell-arc/1.0.0/pbmc_granulocyte_sorted_10k/pbmc_granulocyte_sorted_10k_atac_fragments.tsv.gz
+   wget -O pbmc_granulocyte_sorted_10k_atac_fragments.tsv.gz.tbi https://cf.10xgenomics.com/samples/cell-arc/1.0.0/pbmc_granulocyte_sorted_10k/pbmc_granulocyte_sorted_10k_atac_fragments.tsv.gz.tbi
+   wget -O gencode.v40.annotation.gtf.gz https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_40/gencode.v40.annotation.gtf.gz
+   wget -O hg38-blacklist.v2.bed.gz https://raw.githubusercontent.com/Boyle-Lab/Blacklist/master/lists/hg38-blacklist.v2.bed.gz
+   
+   ```
+
+
+
+4. Copy the job definition file into the `inputs` folder.
+   ```bash
+   cp ../sc-seq-analysis/jobs/sc-rna-analyze-wf.yaml .
+   ```
+5. Create a folder for workflow outputs and execute `sc-rna-analyze-wf.cwl` workflow with `sc-rna-analyze-wf.yaml` job definition file.
+   ```bash
+   cd ..
+   mkdir outputs
+   cd outputs
+   cwltool ../sc-seq-analysis/workflows/sc-rna-analyze-wf.cwl ../inputs/sc-rna-analyze-wf.yaml
+   ```
+
+**Expected outputs (some of the plots and files are omitted)**

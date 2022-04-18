@@ -8,7 +8,7 @@ For detailed workflow structure refer to [CWL Viewer](https://w3id.org/cwl/view/
 --------
 
 To reproduce the analysis of Multiome ATAC and RNA sequencing data described in the 
-[WNN analysis of 10x Multiome, RNA + ATAC](https://satijalab.org/seurat/articles/weighted_nearest_neighbor_analysis.html#wnn-analysis-of-10x-multiome-rna-atac-1) vignette make sure you have [cwltool](https://github.com/common-workflow-language/cwltool), [Docker](https://www.docker.com/), `git` and `wget` tools installed. Then proceed to the following steps.
+[WNN analysis of 10x Multiome, RNA + ATAC](https://satijalab.org/seurat/articles/weighted_nearest_neighbor_analysis.html#wnn-analysis-of-10x-multiome-rna-atac-1) vignette make sure you have [cwltool](https://github.com/common-workflow-language/cwltool), [Docker](https://www.docker.com/), `git`, `gzip` and `wget` tools installed. Then proceed to the following steps.
 
 :heavy_exclamation_mark: _With the minimum required Docker configuration (4 CPU and 32GB of RAM) the approximate running time is up to 3.5 h._
 
@@ -27,21 +27,19 @@ To reproduce the analysis of Multiome ATAC and RNA sequencing data described in 
    wget -O pbmc_granulocyte_sorted_10k_atac_fragments.tsv.gz.tbi https://cf.10xgenomics.com/samples/cell-arc/1.0.0/pbmc_granulocyte_sorted_10k/pbmc_granulocyte_sorted_10k_atac_fragments.tsv.gz.tbi
    wget -O gencode.v40.annotation.gtf.gz https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_40/gencode.v40.annotation.gtf.gz
    wget -O hg38-blacklist.v2.bed.gz https://raw.githubusercontent.com/Boyle-Lab/Blacklist/master/lists/hg38-blacklist.v2.bed.gz
-   
+   gzip -d hg38-blacklist.v2.bed.gz
+   gzip -d gencode.v40.annotation.gtf.gz
    ```
-
-
-
 4. Copy the job definition file into the `inputs` folder.
    ```bash
-   cp ../sc-seq-analysis/jobs/sc-rna-analyze-wf.yaml .
+   cp ../sc-seq-analysis/jobs/sc-multiome-analyze-wf.yaml .
    ```
-5. Create a folder for workflow outputs and execute `sc-rna-analyze-wf.cwl` workflow with `sc-rna-analyze-wf.yaml` job definition file.
+5. Create a folder for workflow outputs and execute `sc-multiome-analyze-wf.cwl` workflow with `sc-multiome-analyze-wf.yaml` job definition file.
    ```bash
    cd ..
    mkdir outputs
    cd outputs
-   cwltool ../sc-seq-analysis/workflows/sc-rna-analyze-wf.cwl ../inputs/sc-rna-analyze-wf.yaml
+   cwltool ../sc-seq-analysis/workflows/sc-multiome-analyze-wf.cwl ../inputs/sc-multiome-analyze-wf.yaml
    ```
 
 **Expected outputs (some of the plots and files are omitted)**

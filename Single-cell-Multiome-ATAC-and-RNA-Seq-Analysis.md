@@ -73,9 +73,30 @@ Example of UCSC Cell Browser window.
 ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_1_raw_qc_mtrcs_dnst.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_1_fltr_qc_mtrcs_dnst.png)
 
 **Step 2.** Dimensionality reduction and evaluating confounding sources of variation for RNA assay.
+
 |                                                  |                                                  |
 |:------------------------------------------------:|:------------------------------------------------:|
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_2_elbow.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_2_qc_dim_corr.png) |
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_2_umap.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_2_umap_qc_mtrcs.png) |
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_2_umap_spl_umi.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_2_umap_spl_gene.png) |
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_2_umap_spl_mito.png) ||
+
+**Step 2.** Dimensionality reduction and evaluating confounding sources of variation for ATAC assay.
+
+|                                |                                |                                |
+|:------------------------------:|:------------------------------:|:------------------------------:|
+| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_3_umap.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_3_umap_qc_mtrcs.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_3_qc_dim_corr.png)
+
+**Step 3.** Cluster analysis of multimodal data, gene markers and differentially accessible peaks identification.
+|                                |                                |
+|:------------------------------:|:------------------------------:|
+| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_umap_res_0.5.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_avg_res_0.5.png) |
+
+|                             |                             |                             |
+|:---------------------------:|:---------------------------:|:---------------------------:|
+| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_per_cell_res_0.5_CD4.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_cvrg_res_0.5_CD4.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_dnst_res_0.5_CD4.png) |
+| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_per_cell_res_0.5_SELL.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_cvrg_res_0.5_SELL.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_dnst_res_0.5_SELL.png) |
+| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_per_cell_res_0.5_ITGA1.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_cvrg_res_0.5_ITGA1.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_dnst_res_0.5_ITGA1.png) |
+| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_per_cell_res_0.5_CD8A.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_cvrg_res_0.5_CD8A.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_dnst_res_0.5_CD8A.png) |
+| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_per_cell_res_0.5_FOXP3.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_cvrg_res_0.5_FOXP3.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_dnst_res_0.5_FOXP3.png) |
+| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_per_cell_res_0.5_SPI1.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_cvrg_res_0.5_SPI1.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_dnst_res_0.5_SPI1.png) |

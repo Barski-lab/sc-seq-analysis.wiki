@@ -43,3 +43,12 @@ To reproduce the analysis of Multiome ATAC and RNA sequencing data described in 
    ```
 
 **Expected outputs (some of the plots and files are omitted)**
+
+Note, clustering results can be also evaluated interactively in [UCSC Cell Browser](https://cellbrowser.readthedocs.io/en/master/) using [RangeHTTPServer](https://pypi.org/project/rangehttpserver/) or any other simple HTTP server.
+   ```bash
+   cd html_data
+   python3 -m RangeHTTPServer   # open http://localhost:8000/
+   ```
+Example of UCSC Cell Browser window.
+|                   |                   |
+|:-----------------:|:-----------------:|

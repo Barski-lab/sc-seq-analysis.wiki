@@ -100,3 +100,7 @@ Example of UCSC Cell Browser window.
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_per_cell_res_0.5_CD8A.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_cvrg_res_0.5_CD8A.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_dnst_res_0.5_CD8A.png) |
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_per_cell_res_0.5_FOXP3.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_cvrg_res_0.5_FOXP3.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_dnst_res_0.5_FOXP3.png) |
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_per_cell_res_0.5_SPI1.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_cvrg_res_0.5_SPI1.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_multiome_analyze_wf/s_4_xpr_dnst_res_0.5_SPI1.png) |
+
+Example of the table with identified gene markers (top 10 rows)
+
+Example of the table with identified differentially accessible peaks (top 10 rows)

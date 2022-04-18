@@ -1,3 +1,8 @@
+To reproduce the analysis of single RNA sequencing data described in the 
+[Surumbayeva, Kotliar et al., 2021](https://doi.org/10.1016/j.xpro.2021.100989) paper follow these steps.
+
+
+
 Runs filtering, normalization, scaling, integration (optionally), and clustering for single or aggregated single-cell RNA-Seq datasets.
 
 Step 1. Filters single-cell RNA-Seq datasets based on the common QC metrics.

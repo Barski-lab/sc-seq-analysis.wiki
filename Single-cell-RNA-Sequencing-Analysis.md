@@ -39,7 +39,9 @@ To reproduce the analysis of single-cell RNA sequencing data described in the
    cwltool ../sc-seq-analysis/workflows/sc-rna-analyze-wf.cwl ../inputs/sc-rna-analyze-wf.yaml
    ```
 
-Step 1. Filters single-cell RNA-Seq datasets based on the common QC metrics.
+**Expected outputs**
+
+QC metrics and results of the filtering step.
 
  Raw                                              | Filtered
 :------------------------------------------------:|:------------------------------------------------:

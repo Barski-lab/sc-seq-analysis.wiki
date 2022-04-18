@@ -35,4 +35,6 @@ Step 3. Clusters single-cell RNA-Seq datasets, identifies gene markers.
 | ![Grouped by cluster split by condition cells composition plot. Downsampled](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_3_cmp_gr_clst_spl_cnd_res_0.5.png) | ![Grouped by condition split by cluster cells composition plot. Downsampled](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_3_cmp_gr_cnd_spl_clst_res_0.5.png) |
 | ![Grouped by cell cycle phase split by dataset cells composition plot. Downsampled](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_3_cmp_gr_ph_spl_idnt_res_0.5.png) | ![Grouped by cell cycle phase split by cluster cells composition plot. Downsampled](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_3_cmp_gr_ph_spl_clst_res_0.5.png) |
 
+![Split by grouping condition clustered cells UMAP](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_3_umap_spl_cnd_res_0.5.png)
+![Split by cell cycle phase clustered cells UMAP](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_3_umap_spl_ph_res_0.5.png)
 

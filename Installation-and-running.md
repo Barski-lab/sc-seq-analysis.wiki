@@ -3,6 +3,8 @@ All CWL files from this repository are compatible with any workflow management s
 1. To get a list of all input parameters for a CWL workflow see example below.
 
     ```
+    cwltool sc-rna-analyze-wf.cwl --help
+
     usage: sc-rna-analyze-wf.cwl [-h] [--aggregation_metadata AGGREGATION_METADATA] [--barcodes_data BARCODES_DATA] [--cell_cycle_data CELL_CYCLE_DATA] --feature_bc_matrices_folder
                                  FEATURE_BC_MATRICES_FOLDER [--grouping_data GROUPING_DATA] [--highly_var_genes_count HIGHLY_VAR_GENES_COUNT] [--maximum_mito_perc MAXIMUM_MITO_PERC]
                                  [--minimum_logfc MINIMUM_LOGFC] [--minimum_pct MINIMUM_PCT] [--mito_pattern MITO_PATTERN] [--parallel_memory_limit PARALLEL_MEMORY_LIMIT]

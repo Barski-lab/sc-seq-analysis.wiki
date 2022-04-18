@@ -1,5 +1,3 @@
-**Running from command line**
-
 All CWL files from this repository are compatible with any workflow management system or runner that implements CWL v1.0 standard (see the list [here](https://www.commonwl.org/#Implementations)). As an example, we will use [cwltool](https://github.com/common-workflow-language/cwltool) (the reference implementation) to show how to get the list of input parameters for any CWL file in order to run it from the command line. Additionally, we will show how to generate a template job definition file to be used as an alternative way of setting workflow input parameters. Please note, for better portability and reproducibility all the tools used in our workflows are wrapped into Docker containers, thus a properly configured [Docker](https://www.docker.com/) installation is **required**.
 
 1. To get a list of all input parameters for a CWL workflow see example below.

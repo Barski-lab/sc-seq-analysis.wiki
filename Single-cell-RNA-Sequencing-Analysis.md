@@ -3,21 +3,12 @@
 The main functional blocks of [sc-rna-analyze-wf.cwl](https://github.com/Barski-lab/sc-seq-analysis/blob/e70b7fab45e4bd2abfb7dab2b8b1f79ce904ac69/workflows/sc-rna-analyze-wf.cwl) workflow are shown below.
 For detailed workflow description refer to [CWL Viewer](https://w3id.org/cwl/view/git/e70b7fab45e4bd2abfb7dab2b8b1f79ce904ac69/workflows/sc-rna-analyze-wf.cwl).
 
-
 ![scRNA-Seq scheme](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/readme/sc-rna-analyze-wf-scheme.png)
 
-
-
-
-
-
-
-
+--------
 
 To reproduce the analysis of single RNA sequencing data described in the 
 [Surumbayeva, Kotliar et al., 2021](https://doi.org/10.1016/j.xpro.2021.100989) paper follow these steps.
-
-
 
 Step 1. Filters single-cell RNA-Seq datasets based on the common QC metrics.
 

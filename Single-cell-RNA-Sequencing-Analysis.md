@@ -15,8 +15,17 @@ Step 1. Filters single-cell RNA-Seq datasets based on the common QC metrics.
 ![Split by grouping condition the novelty score per cell density](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_raw_nvlt_dnst_spl_cnd.png) | ![Split by grouping condition the novelty score per cell density](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_fltr_nvlt_dnst_spl_cnd.png)
 ![QC metrics per cell density](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_raw_qc_mtrcs_dnst.png) | ![QC metrics per cell density](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_fltr_qc_mtrcs_dnst.png)
 
-
-
 Step 2. Integrates multiple single-cell RNA-Seq datasets, reduces dimensionality using PCA.
+
+![Elbow plot (from cells PCA)](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_elbow.png)
+![Correlation plots between QC metrics and cells PCA components](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_qc_dim_corr.png)
+![QC metrics on cells UMAP](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_qc_mtrcs.png)
+![Split by the genes per cell counts cells UMAP](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_spl_gene.png)
+![Grouped by condition split by the genes per cell counts cells UMAP](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_gr_cnd_spl_gene.png)
+![Split by the UMI per cell counts cells UMAP](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_spl_umi.png)
+![Grouped by condition split by the UMI per cell counts cells UMAP](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_gr_cnd_spl_umi.png)
+![Split by the percentage of transcripts mapped to mitochondrial genes cells UMAP](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_spl_mito.png)
+![Grouped by condition split by the percentage of transcripts mapped to mitochondrial genes cells UMAP](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_gr_cnd_spl_mito.png)
+
 
 Step 3. Clusters single-cell RNA-Seq datasets, identifies gene markers.

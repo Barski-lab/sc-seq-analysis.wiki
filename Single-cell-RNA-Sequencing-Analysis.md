@@ -62,12 +62,14 @@ Dimensionality reduction and evaluating confounding sources of variation.
 |:------------------------------------------------:|:------------------------------------------------:|
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_elbow.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_qc_dim_corr.png) |
 
-![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_qc_mtrcs.png)
+|                                                  |
+|:------------------------------------------------:|
+| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_qc_mtrcs.png) |
 
 |                                                  |                                                  |
 |:------------------------------------------------:|:------------------------------------------------:|
-| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_spl_gene.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_gr_cnd_spl_gene.png) |
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_spl_umi.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_gr_cnd_spl_umi.png) |
+| ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_spl_gene.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_gr_cnd_spl_gene.png) |
 | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_spl_mito.png) | ![](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_2_umap_gr_cnd_spl_mito.png) |
 
 Step 3. Clusters single-cell RNA-Seq datasets, identifies gene markers.

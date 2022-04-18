@@ -14,7 +14,7 @@ Step 1. Filters single-cell RNA-Seq datasets based on the common QC metrics.
 ![Novelty score per cell density](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_raw_nvlt_dnst.png) | ![Novelty score per cell density](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_fltr_nvlt_dnst.png)
 ![Split by grouping condition the novelty score per cell density](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_raw_nvlt_dnst_spl_cnd.png) | ![Split by grouping condition the novelty score per cell density](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_fltr_nvlt_dnst_spl_cnd.png)
 ![QC metrics per cell density](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_raw_qc_mtrcs_dnst.png) | ![QC metrics per cell density](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_fltr_qc_mtrcs_dnst.png)
-
+![PC1 and PC2 from the QC metrics PCA](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_raw_1_2_qc_mtrcs_pca.png) | ![PC1 and PC2 from the QC metrics PCA](https://github.com/michael-kotliar/sc-seq-analysis-wiki-data/raw/main/sc_rna_analyze_wf/s_1_fltr_1_2_qc_mtrcs_pca.png)
 
 
 

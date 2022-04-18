@@ -19,8 +19,6 @@ To reproduce the analysis of single RNA sequencing data described in the
 
 
 
-Runs filtering, normalization, scaling, integration (optionally), and clustering for single or aggregated single-cell RNA-Seq datasets.
-
 Step 1. Filters single-cell RNA-Seq datasets based on the common QC metrics.
 
  Raw                                              | Filtered

@@ -62,7 +62,7 @@ All CWL files from this repository are compatible with any workflow management s
     ```
     cwltool --make-template sc-rna-analyze-wf.cwl > sc-rna-analyze-wf.yaml
     ```
-3. To execute the workflow with the custom parameters open `sc-rna-analyze-wf.yaml` file in a text editor, update the values of provided in the file inputs, save changes and run as follows.
+3. To execute the workflow with the custom parameters open `sc-rna-analyze-wf.yaml` file in a text editor, update the values of the provided in the file inputs, save changes, and run as follows.
     ```
     cwltool sc-rna-analyze-wf.cwl sc-rna-analyze-wf.yaml
     ```

@@ -10,7 +10,7 @@ For detailed workflow structure refer to [CWL Viewer](https://w3id.org/cwl/view/
 To reproduce the analysis of Multiome ATAC and RNA sequencing data described in the 
 [WNN analysis of 10x Multiome, RNA + ATAC](https://satijalab.org/seurat/articles/weighted_nearest_neighbor_analysis.html#wnn-analysis-of-10x-multiome-rna-atac-1) vignette make sure you have [cwltool](https://github.com/common-workflow-language/cwltool), [Docker](https://www.docker.com/), `git`, `gzip` and `wget` tools installed. Then proceed to the following steps.
 
-:heavy_exclamation_mark: _With the minimum required Docker configuration (4 CPU and 32GB of RAM) the approximate running time is up to 3.5 h._
+:heavy_exclamation_mark: _With the minimum required Docker configuration (4 CPU and 32GB of RAM) the approximate running time is up to 6 h._
 
 1. Create a temporary folder and clone the current repository.
    ```bash

@@ -40,7 +40,7 @@ First, make sure you have [cwltool](https://github.com/common-workflow-language/
 
 **Expected outputs (some of the plots and files are omitted)**
 
-Note, as the Docker image is being frequently updated, the UMAP plots below may exactly correspond to your outputs. In order to reproduce exactly the same outputs, switch to [4819746](https://github.com/Barski-lab/sc-seq-analysis/commit/4819746985c11bdfca0c6e7163e1f3facdad7ee0) commit.
+Note, as the Docker image is being frequently updated, your outputs may not exactly correspond to the plots below. In order to reproduce exactly the same outputs, switch to [4819746](https://github.com/Barski-lab/sc-seq-analysis/commit/4819746985c11bdfca0c6e7163e1f3facdad7ee0) commit.
 
 Clustering results can be also evaluated interactively in [UCSC Cell Browser](https://cellbrowser.readthedocs.io/en/master/) using [RangeHTTPServer](https://pypi.org/project/rangehttpserver/) or any other simple HTTP server.
    ```bash

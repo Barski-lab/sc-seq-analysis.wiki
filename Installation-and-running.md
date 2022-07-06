@@ -16,4 +16,4 @@ A general example of running any workflow with *cwltool* is shown below.
     ```
     cwltool workflow.cwl job.yaml
     ```
-For `sc-rna-analyze-wf.cwl` and `sc-multiome-analyze-wf.cwl` workflows running examples refer to [Single-cell RNA Sequencing Analysis](https://github.com/Barski-lab/sc-seq-analysis/wiki/Single-cell-RNA-Sequencing-Analysis) and [Single-cell Multiome ATAC and RNA Seq Analysis](https://github.com/Barski-lab/sc-seq-analysis/wiki/Single-cell-Multiome-ATAC-and-RNA-Seq-Analysis) correspondingly.
+For `sc-rna-analyze-wf.cwl` and `sc-multiome-analyze-wf.cwl` workflows running examples refer to [Single-cell RNA Sequencing Analysis](https://github.com/Barski-lab/sc-seq-analysis/wiki/Single-cell-RNA-Sequencing-Analysis) and [Single-cell Multiome ATAC-Seq and RNA-Seq Analysis](https://github.com/Barski-lab/sc-seq-analysis/wiki/Single-cell-Multiome-ATAC-Seq-and-RNA-Seq-Analysis) correspondingly.

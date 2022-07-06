@@ -41,7 +41,7 @@ In this example we will run the analysis of Single-cell RNA sequencing data desc
 
 **Expected outputs (some of the plots and files are omitted)**
 
-Note, as the Docker image is being frequently updated, your outputs may not exactly correspond to the plots below. In order to reproduce exactly the same outputs, switch to [4819746](https://github.com/Barski-lab/sc-seq-analysis/tree/4819746985c11bdfca0c6e7163e1f3facdad7ee0) commit.
+Note, as we constantly improve our tools and update Dockerfile frequently, your outputs can be slightly different from the plots below. In order to reproduce exactly the same results, switch to [4819746](https://github.com/Barski-lab/sc-seq-analysis/tree/4819746985c11bdfca0c6e7163e1f3facdad7ee0) commit.
 
 Clustering results can be also evaluated interactively in [UCSC Cell Browser](https://cellbrowser.readthedocs.io/en/master/) using [RangeHTTPServer](https://pypi.org/project/rangehttpserver/) or any other simple HTTP server.
 

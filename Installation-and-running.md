@@ -11,9 +11,9 @@ A general example of running any workflow with *cwltool* is shown below.
     ```
     cwltool --make-template workflow.cwl > job.yaml
     ```
-2. Open `job.yaml` file in a text editor, update the values of the provided in the file inputs, and save changes.
-2. Run the workflow with the updated job definition file.
+2. Open `job.yaml` file in a text editor, update the values of the provided inputs, and save changes.
+3. Run the workflow with the updated job definition file.
     ```
     cwltool workflow.cwl job.yaml
     ```
-
+For 

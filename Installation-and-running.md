@@ -4,16 +4,16 @@ pip install cwltool   # this will install the latest version from Pypi
 ```
 Please note, for better portability and reproducibility all the tools used in our workflows are containerized, thus a properly configured [Docker](https://www.docker.com/) is **required**.
 
-An example of running *sc-rna-analyze-wf.cwl* workflow with *cwltool* is shown below.
+A general example of running any workflow with *cwltool* is shown below.
 
-1. Create a template for the job definition.
+1. Create a template job definition file.
 
     ```
-    cwltool --make-template sc-rna-analyze-wf.cwl > sc-rna-analyze-wf.yaml
+    cwltool --make-template workflow.cwl > job.yaml
     ```
-2. Open `sc-rna-analyze-wf.yaml` file in a text editor, update the values of the provided in the file inputs, save changes.
+2. Open `job.yaml` file in a text editor, update the values of the provided in the file inputs, and save changes.
 2. Run the workflow with the updated job definition file.
     ```
-    cwltool sc-rna-analyze-wf.cwl sc-rna-analyze-wf.yaml
+    cwltool workflow.cwl job.yaml
     ```
 

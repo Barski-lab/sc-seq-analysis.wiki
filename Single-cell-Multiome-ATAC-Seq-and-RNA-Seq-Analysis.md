@@ -44,7 +44,10 @@ To reproduce the analysis of Multiome ATAC and RNA sequencing data described in 
 
 **Expected outputs (some of the plots and files are omitted)**
 
-Note, clustering results can be also evaluated interactively in [UCSC Cell Browser](https://cellbrowser.readthedocs.io/en/master/) using [RangeHTTPServer](https://pypi.org/project/rangehttpserver/) or any other simple HTTP server.
+Note, as the Docker image is being frequently updated, your outputs may not exactly correspond to the plots below. In order to reproduce exactly the same outputs, switch to [4819746](https://github.com/Barski-lab/sc-seq-analysis/commit/4819746985c11bdfca0c6e7163e1f3facdad7ee0) commit.
+
+Clustering results can be also evaluated interactively in [UCSC Cell Browser](https://cellbrowser.readthedocs.io/en/master/) using [RangeHTTPServer](https://pypi.org/project/rangehttpserver/) or any other simple HTTP server.
+
    ```bash
    cd html_data
    python3 -m RangeHTTPServer   # open http://localhost:8000/

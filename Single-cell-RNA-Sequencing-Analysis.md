@@ -7,7 +7,7 @@ For a detailed workflow structure refer to [CWL Viewer](https://w3id.org/cwl/vie
 
 --------
 
-In this example, we will run the analysis of Single-cell RNA sequencing data described in the 
+In this example we will run the analysis of Single-cell RNA sequencing data described in the 
 [Surumbayeva, Kotliar et al. (2021)](https://www.sciencedirect.com/science/article/pii/S266616672100695X) paper. First, make sure you have [cwltool](https://github.com/common-workflow-language/cwltool), [Docker](https://www.docker.com/), `git` and `wget` tools installed, then proceed to the steps below.
 
 :heavy_exclamation_mark: _With the minimum required Docker configuration (4 CPU and 20GB of RAM) the approximate running time is up to 1 h._

@@ -7,8 +7,7 @@ For detailed workflow structure refer to [CWL Viewer](https://w3id.org/cwl/view/
 
 --------
 
-To reproduce the analysis of single-cell RNA sequencing data described in the 
-[Surumbayeva, Kotliar et al., 2021](https://doi.org/10.1016/j.xpro.2021.100989) paper make sure you have [cwltool](https://github.com/common-workflow-language/cwltool), [Docker](https://www.docker.com/), `git` and `wget` tools installed. Then proceed to the following steps.
+First, make sure you have [cwltool](https://github.com/common-workflow-language/cwltool), [Docker](https://www.docker.com/), `git` and `wget` tools installed, then proceed to the following steps.
 
 :heavy_exclamation_mark: _With the minimum required Docker configuration (4 CPU and 20GB of RAM) the approximate running time is up to 1 h._
 
